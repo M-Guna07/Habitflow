@@ -5,7 +5,7 @@ A habit-tracking app designed to make consistency feel rewarding, not stressful.
 🔗 Live Figma Prototype: [https://www.figma.com/proto/i7MsN9ZNqhzRO8LPSqWmkc/Habitflow?node-id=0-1&t=sBS3AG8NaOXq4TBU-1]
 
 **Tools used:** Figma, Claude
-**Role:** UI/UX Designer (solo project)
+**Role:** UI/UX Designer (Self Learning project)
 
 ---
 
